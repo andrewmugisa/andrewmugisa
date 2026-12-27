@@ -7,6 +7,12 @@
 
 ## 🚀 Active Projects
 
+### 🔐 [Autonomous-Car-with-Obstacle-Detection]([https://github.com/andrewmugisa/Spring_auth](https://github.com/andrewmugisa/Autonomous-Car-with-Obstacle-Detection)
+<img width="900" height="675" alt="image" src="https://github.com/user-attachments/assets/c338e6e4-583a-4df4-9260-6e5634557148" />
+
+
+---
+
 ### 🔐 [Spring_auth](https://github.com/andrewmugisa/Spring_auth)
 A production-ready Spring Boot authentication library with JWT authentication, token blacklisting, expiring email verification codes, stateless security, and a clean layered architecture. 
 Built to be plugged into any Spring project.  
