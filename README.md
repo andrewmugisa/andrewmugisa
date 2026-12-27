@@ -8,7 +8,7 @@
 ## 🚀 Active Projects
 
 ### 🔐 [Autonomous-Car-with-Obstacle-Detection]([https://github.com/andrewmugisa/Spring_auth](https://github.com/andrewmugisa/Autonomous-Car-with-Obstacle-Detection)
-<img width="800" height="575" alt="image" src="https://github.com/user-attachments/assets/c338e6e4-583a-4df4-9260-6e5634557148" />
+<img width="600" height="375" alt="image" src="https://github.com/user-attachments/assets/c338e6e4-583a-4df4-9260-6e5634557148" />
 
 
 ---
